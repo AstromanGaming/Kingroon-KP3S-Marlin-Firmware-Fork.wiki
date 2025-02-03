@@ -1,4 +1,4 @@
-For: Default Build, AstromanGaming's Build
+Applicable for: Generic/Default Build, AstromanGaming's Build
 
 Requirements: SD Card, Kingroon KP3S
 
