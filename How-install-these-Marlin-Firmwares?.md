@@ -1,4 +1,4 @@
-### Applicable for: All
+**Applicable for: All**
 
 ## Requirements: SD Card, Kingroon KP3S
 
