@@ -1,4 +1,4 @@
-Applicable for: Generic/Default Build, AstromanGaming's Build
+Applicable for: All
 
 Requirements: SD Card, Kingroon KP3S
 
