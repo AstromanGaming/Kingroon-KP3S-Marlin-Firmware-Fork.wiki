@@ -1,4 +1,4 @@
-### Applicable for: AstromanGaming's Build
+**Applicable for: AstromanGaming's Build**
 
 Because [AstromanGaming](https://github.com/AstromanGaming) first language is French.
 
