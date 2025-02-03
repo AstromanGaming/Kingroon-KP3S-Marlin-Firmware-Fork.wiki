@@ -1,3 +1,3 @@
-Because AstromanGaming first language it's French and it's more easy for him to create only one firmware per release.
+Because AstromanGaming first language is French and it's easier for him to create only one firmware per release (one Firmware for English and one Firmware for French by default).
 
-But, if you want English language, go to settings (Wrench with Gear icon), go to the bottom of the menu and click on "Français" and click on English, voila!
+But, if you want the English language, go to settings (wrench with gear icon), go to the bottom of the menu and click on "Français" and click on English, voila!
