@@ -1,6 +1,6 @@
-Applicable for: All
+### Applicable for: All
 
-Requirements: SD Card, Kingroon KP3S
+## Requirements: SD Card, Kingroon KP3S
 
 1. Download the Firmware in [Releases](https://github.com/AstromanGaming/Kingroon-KP3S-Marlin-Firmware-Fork/releases).
 
