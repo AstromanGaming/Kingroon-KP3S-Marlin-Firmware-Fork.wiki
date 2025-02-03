@@ -1,3 +1,7 @@
-1. Generic/Default Build:
+## Generic/Default Build:
 
-2. AstromanGaming's Build:
+* Languages: **English**, French, Spanish...
+
+## AstromanGaming's Build:
+
+* Languages: **French**, English 
