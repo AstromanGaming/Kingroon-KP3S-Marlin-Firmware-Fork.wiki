@@ -1,4 +1,4 @@
-## Generic/Default Build:
+## Generic Build:
 
 * Languages: **English**, French, Spanish...
 
